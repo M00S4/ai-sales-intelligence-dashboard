@@ -279,6 +279,10 @@ The dashboard covers areas such as:
 * Category performance
 * Sales channel performance
 
+### 📈 Interactive Power BI Dashboard Preview
+
+![Power BI Sales Intelligence Dashboard](reports/PowerBI-dashboard.png)
+
 ## What I Learned
 
 Through this project I worked with an end-to-end analytics workflow rather than just analyzing a dataset in a notebook.
